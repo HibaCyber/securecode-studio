@@ -1,0 +1,8 @@
+{
+  "name": "SecureCode Studio",
+  "description": "Code Vulnerability Assessment and Secure Code Generation workspace with Defensive and Offensive dual-mode analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
